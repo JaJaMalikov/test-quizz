@@ -1,0 +1,10 @@
+streamlit
+openai
+html2image
+pyperclip
+geopy
+folium
+selenium
+scikit-learn
+spotipy
+pyvis
